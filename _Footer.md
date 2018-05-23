@@ -1,0 +1,1 @@
+Copyright © 2018 David Wikler - david.wikler[AT]ulb.ac.be - Some Rights Reserved
