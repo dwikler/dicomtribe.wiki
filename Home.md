@@ -5,6 +5,7 @@ The following XSLT stylesheets are currently available
 ##### 1. DICOM Part 6 Tables of Elements
 
 Part 6 contains the Data Dictionary of the DICOM standard.
+
 It includes 3 tables with information of all DICOM elements or DICOM attribute:
   * _**Data Elements**_ are used to encode the information of objects
   * _**File Meta Elements**_ are used to encode file header information (see Part 10)
@@ -28,7 +29,8 @@ The following stylesheet extract all tables at once
 
 #####  2. DICOM Part 15 Annex E Application Level Confidentiality Profiles
 
-Part 15 contains the Security and System Management Profiles. Annex E contains the Application Level Confidentiality Profiles which define how to de-identify DICOM objects or files.
+Part 15 contains the Security and System Management Profiles.  
+Annex E contains the Application Level Confidentiality Profiles which define how to de-identify DICOM objects or files.  
 DicomEdit is a language which is used to define de-identification scripts for [DicomBrowser](http://nrg.wustl.edu/software/dicom-browser/) software and [XNAT](https://www.xnat.org/) platform
 
 The XSLT stylesheets extract information from Annex E Table of Part 15 in DocBook XML format and converts to DicomEdit scripts format.
